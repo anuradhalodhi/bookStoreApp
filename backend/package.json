@@ -1,16 +1,30 @@
 {
-  "name": "backend",
+  "name": "bookstore",
   "version": "1.0.0",
-  "description": "",
+  "description": "mern project",
+  "keywords": [],
+  "type": "module",
+  "homepage": "https://github.com/anuradhalodhi/bookStoreApp#readme",
+  "bugs": {
+    "url": "https://github.com/anuradhalodhi/bookStoreApp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anuradhalodhi/bookStoreApp.git"
+  },
+  "license": "ISC",
+  "author": "Anuradha",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "express": "^5.2.1"
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.1",
+    "nodemon": "^3.1.11"
   }
 }

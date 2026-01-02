@@ -1,5 +1,4 @@
-import React from "react"; 
-import bannerImg from "../assets/Banner.jpg"
+import bannerImg from "../assets/Banner.jpg";
 function Banner() {
   return (
     <>
@@ -30,7 +29,7 @@ function Banner() {
             </label>
            
           </div>
-          <button className="btn mt-6 btn-secondary">Secondary</button>
+          <button className="btn mt-6 btn-secondary">Get Started</button>
         </div>
         <div className=" order-1 w-full md:w-1/2">
         <img src={bannerImg}  className="h-90"alt="" />
